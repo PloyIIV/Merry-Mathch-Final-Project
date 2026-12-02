@@ -188,7 +188,7 @@ export const Matching = () => {
         </div>
       )}
       <div className="flex min-h-0 w-full flex-1 flex-col items-center">
-        <div className="relative my-auto w-full">
+        <div className="relative my-auto w-full flex flex-col items-center">
           {profile == null ? (
             <div
               className="mx-3 flex h-auto max-h-full w-[90%] max-w-sm cursor-pointer flex-col items-center justify-center overflow-y-auto rounded-2xl border border-ppurple-500 bg-pgray-100 px-4 py-6 ring-2 ring-inset hover:bg-ppurple-100 hover:ring-pred-300"
