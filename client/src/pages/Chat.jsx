@@ -66,9 +66,9 @@ const ChatPage = () => {
   const getUserProfile = useCallback(async () => {
     setIsLoading(true);
     const result = await axios.get(`${import.meta.env.VITE_API_URL}/post/profile`);
-    console.log(result.data.data.profile_id);
+    console.log(result.data.data.id);
     setIsLoading(false);
-    setUser(result.data.data.profile_id);
+    setUser(result.data.data.id);
     setUserId(result.data.data.user_id);
     setFullname(result.data.data.fullname);
   }, []);
@@ -81,6 +81,7 @@ const ChatPage = () => {
       timestampt: new Date(),
     });
     setMessageUser1("");
+    getAllMessage(roomId);
   };
 
   const getLastMessage = async () => {
